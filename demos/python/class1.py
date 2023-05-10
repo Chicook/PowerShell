@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 
+import utils.session
 import json
 
 # Define a class with a method that returns JSON
